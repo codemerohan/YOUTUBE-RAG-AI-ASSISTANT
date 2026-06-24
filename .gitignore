@@ -41,4 +41,8 @@ venv.bak/
 
 # Project specific
 data/vectorstore/
+data/logs/
 .env
+.pytest_cache/
+.DS_Store
+
